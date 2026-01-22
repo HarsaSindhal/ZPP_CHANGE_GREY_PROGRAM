@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Grey Grn Change",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Grey Grn Change"
+  },
+  "ui5AppDetails": {
+    "appId": "zchanggreygrn"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_103ACE1549A3ABB83B377C9C24FB9B3244B35203_TM",
+    "semanticObject": "zchangegreygrn",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_103ACE1549A3ABB83B377C9C24FB9B3244B35203_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Grey Grn Change",
+        "subtitle": "PP"
+      }
+    }
+  ]
+}
